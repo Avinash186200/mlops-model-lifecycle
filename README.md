@@ -6,6 +6,11 @@
 
 I built the full life of one model, end to end, on my laptop with no paid services: data checks, training, packaging, a registry with promotion gates, a scoring API, drift monitoring and automatic retraining. The model predicts which subscribers of a made-up service will cancel next month. The data is generated with a seed and has two planted changes, so I can measure what each part of the lifecycle actually catches. Every number in this README comes from `results/*.json`, and one command rebuilds them.
 
+## Watch
+
+- Video walkthrough: [LLMOps Interview Questions (2026): Deploy, Monitor, Retrain + 7 More, With Answers](https://youtu.be/mI9DFGik86c)
+- Video walkthrough: [10 Lessons From Real AI and ML Projects: Data Leakage, LLM Evals, RAG, Fine-Tuning, MLOps](https://youtu.be/LtBrGWQGVpo)
+
 ## What this is
 
 A Python package, `mlcycle`, with:
